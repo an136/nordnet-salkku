@@ -6,13 +6,19 @@ kurssit Yahoo Financesta (Helsingin, Tukholman ja Kööpenhaminan osakkeiden
 päätöskurssit pörssistä eli Nasdaq Nordicista, rahastojen tuoreimman arvon
 suoraan Nordnetista) ja
 näyttää kaiken yhdessä näkymässä. Avoinna oleva ikkuna päivittää kurssit
-itse 15 minuutin välein (ks. *Kurssien haku*).
+itse 15 minuutin välein (ks. *Kurssien haku*). Myös kryptovaluutat (esim.
+Yahoon `BTC-EUR`) toimivat: ne arvostetaan ympäri vuorokauden, ja muualla
+ostetut kryptot voi lisätä omina kirjauksina (ks. *Kryptot omina
+kirjauksina*).
 
 > **In English:** Nordnet-salkku is a desktop portfolio tracker (Python, PySide6) for
 > the Finnish Nordnet transaction export. It rebuilds positions, FIFO cost
 > basis, cash and credit from the raw export, fetches closing prices from
 > Yahoo Finance and shows time-weighted returns (with and without leverage),
-> XIRR, dividends and benchmark comparisons. The user interface and the
+> XIRR, dividends and benchmark comparisons. Cryptocurrencies (Yahoo tickers
+> such as `BTC-EUR`) are supported too; crypto bought elsewhere can be added
+> as manual entries — an AI assistant can read a crypto exchange's export and
+> turn it into those entries. The user interface and the
 > documentation are in Finnish. Try it with the bundled fictional sample
 > portfolio — see *Kokeilu esimerkkisalkulla* below.
 
@@ -186,6 +192,15 @@ tehdä ennen kuin tiedosto on korjattu.
 Uudelle yhtiölle voi antaa lomakkeessa Yahoo-tunnuksen (esim. `SAMPO.HE`),
 jolloin kurssihistoria haetaan automaattisesti seuraavalla latauksella. Ilman
 tunnusta arvo pysyy viimeisimmässä omassa kauppahinnassa (rivi merkitään `≈`).
+
+**Kryptot omina kirjauksina.** Muualla kuin Nordnetissa ostetut kryptot
+lisätään ostoina ja myynteinä tällä lomakkeella, ja Yahoo-tunnukseksi
+annetaan esim. `BTC-EUR` tai `ETH-EUR` (ks. *Kryptovaluutat*). Kryptopörssin
+tapahtumaviennin voi lukea tekoälyavustajalla ja antaa sen lisätä kaupat
+omiksi kirjauksiksi (`data/journal.json`). Tarkista lopputulos: kappaleet,
+hinnat ja kulut euroina sekä päivät. Jos ostoihin käytetty raha ei tullut
+Nordnet-tililtä, kirjaa sitä vastaava talletus, ettei salkun kassa mene
+miinukselle (se näkyisi luottona).
 
 **Kaksoiskirjaukset.** Kun viet Nordnetista uuden tiedoston, se sisältää myös
 ne kaupat, jotka ehdit syöttää käsin. Ohjelma ei yritä tunnistaa niitä itse.

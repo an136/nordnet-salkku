@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# Oma data: tapahtumaviennit, asetukset, tunnuskartta, omat kirjaukset ja
+# kurssivälimuisti. Viennissä on kaikki kaupat, saldot ja salkun numero —
+# näitä ei koskaan lisätä repoon (git-historia säilyttäisi ne pysyvästi).
+data/
+/*.csv
+esimerkki/
+
+# Ohjelmasta ulos viedyt raportit
+raportit/
+
+# Työkalujen välimuistit
+.ruff_cache/
+.coverage
+htmlcov/

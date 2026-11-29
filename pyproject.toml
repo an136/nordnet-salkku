@@ -1,0 +1,25 @@
+[tool.ruff]
+line-length = 120
+target-version = "py311"
+extend-exclude = ["data", "esimerkki"]
+
+[tool.ruff.lint]
+# F = pyflakes (käyttämättömät importit F401, käyttämättömät muuttujat F841, tuntemattomat nimet)
+# E = pycodestyle-virheet, I = importtien järjestys, B = yleiset bugiriskit
+# UP = vanhentunut syntaksi, BLE = paljas except Exception (sallittu perustellusti
+# # noqa: BLE001 -merkinnällä), SIM = yksinkertaistukset
+select = ["F", "E", "W", "I", "B", "UP", "BLE", "SIM"]
+ignore = [
+    "SIM105",   # try/except/pass on luettavampi kuin contextlib.suppress
+]
+
+[tool.ruff.lint.per-file-ignores]
+# Testeissä importteja on tarkoituksella ympäristömuuttujien asetuksen jälkeen ja osioiden alussa.
+"tests/*" = ["E402"]
+
+[tool.ruff.lint.flake8-bugbear]
+# Tyhjä QModelIndex() on muuttumaton: Qt:n vakio-oletus rowCount/columnCount-metodeissa.
+extend-immutable-calls = ["PySide6.QtCore.QModelIndex"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

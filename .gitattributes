@@ -1,0 +1,9 @@
+# Rivinvaihdot: repossa ja työkansiossa LF, riippumatta koneen
+# core.autocrlf-asetuksesta (muuten git varoittaa "LF will be replaced
+# by CRLF" aina, kun LF-tiedosto lisätään).
+* text=auto eol=lf
+
+# Windowsin komentotulkki vaatii .bat-tiedostoihin CRLF:n.
+*.bat text eol=crlf
+
+*.png binary

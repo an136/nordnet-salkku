@@ -6,10 +6,10 @@ kurssit Yahoo Financesta (Helsingin, Tukholman ja Kööpenhaminan osakkeiden
 päätöskurssit pörssistä eli Nasdaq Nordicista, rahastojen tuoreimman arvon
 suoraan Nordnetista) ja
 näyttää kaiken yhdessä näkymässä. Avoinna oleva ikkuna päivittää kurssit
-itse 15 minuutin välein (ks. *Kurssien haku*). Myös kryptovaluutat (esim.
+itse 15 minuutin välein (ks. [*Kurssien haku*](#kurssien-haku)). Myös kryptovaluutat (esim.
 Yahoon `BTC-EUR`) toimivat: ne arvostetaan ympäri vuorokauden, ja muualla
-ostetut kryptot voi lisätä omina kirjauksina (ks. *Kryptot omina
-kirjauksina*).
+ostetut kryptot voi lisätä omina kirjauksina (ks. [*Kryptot omina
+kirjauksina*](#kryptot-omina-kirjauksina)).
 
 > **In English:** Nordnet-salkku is a desktop portfolio tracker (Python, PySide6) for
 > the Finnish Nordnet transaction export. It rebuilds positions, FIFO cost
@@ -20,7 +20,7 @@ kirjauksina*).
 > as manual entries — an AI assistant can read a crypto exchange's export and
 > turn it into those entries. The user interface and the
 > documentation are in Finnish. Try it with the bundled fictional sample
-> portfolio — see *Kokeilu esimerkkisalkulla* below.
+> portfolio — see [*Kokeilu esimerkkisalkulla*](#kokeilu-esimerkkisalkulla) below.
 
 **En kehitä ohjelmaa enää.** Ota oma kopio (fork) ja kehitä sitä vapaasti —
 MIT-lisenssi sallii sen. Kommentit ohjelmasta ovat silti tervetulleita
@@ -31,8 +31,8 @@ Nordnet-tapahtumien varassa, joten se tuntee vain osan Nordnetin
 tapahtumatyypeistä — kaikkia mahdollisia tapahtumia ei ole ollut tiedossa.
 Voit ottaa ohjelman vapaasti käyttöön ja saada omat tapahtumavientisi
 luettua oikein esimerkiksi tekoälyavusteisella kehityksellä: ohjelma listaa
-tunnistamattomat vientirivit Tiedot-välilehdellä (ks. *Tunnistamattomat
-vientirivit*), ja niiden pohjalta tunnistuksen voi lisätä.
+tunnistamattomat vientirivit Tiedot-välilehdellä (ks. [*Tunnistamattomat
+vientirivit*](#tunnistamattomat-vientirivit)), ja niiden pohjalta tunnistuksen voi lisätä.
 
 > **I no longer develop this program.** Fork it and develop it freely — the
 > MIT license allows that. Comments about the program are still welcome by
@@ -43,16 +43,16 @@ vientirivit*), ja niiden pohjalta tunnistuksen voi lisätä.
 > types — not every possible transaction has been seen. You are free to use
 > it and to get your own exports read correctly, for example with AI-assisted
 > development: the program lists unrecognized export rows on the Tiedot tab
-> (see *Tunnistamattomat vientirivit*), and support for them can be added
+> (see [*Tunnistamattomat vientirivit*](#tunnistamattomat-vientirivit)), and support for them can be added
 > from there.
 
 ![Nordnet-salkku-ohjelman päänäkymä: tunnusluvut, omistukset, jakauma ja tuottokehitys vertailuindeksiin](docs/kuvakaappaus.png)
 
-*Kuvassa on ohjelman mukana tuleva keksitty esimerkkisalkku (ks. Kokeilu esimerkkisalkulla).*
+*Kuvassa on ohjelman mukana tuleva keksitty esimerkkisalkku (ks. [Kokeilu esimerkkisalkulla](#kokeilu-esimerkkisalkulla)).*
 
 **Vastuuvapaus.** Ohjelma on harrasteprojekti, ei sijoitusneuvontaa eikä
 veroilmoituksen pohja. Luvut voivat olla virheellisiä — tarkista olennaiset
-luvut aina Nordnetista. Ks. *Lisenssi*.
+luvut aina Nordnetista. Ks. [*Lisenssi*](#lisenssi).
 
 ## Käynnistys
 
@@ -70,14 +70,14 @@ Windowsissa voi myös kaksoisnapsauttaa `Salkku.bat`.
 
 Käyttöliittymä on tehty PySide6:lla (Qt for Python). Qt:ta ei tarvitse
 asentaa erikseen: `pip` tuo sen valmiiksi käännettynä PySide6-paketin
-mukana. Paketti on iso — asennettuna noin 700 Mt. Ks. *Riippuvuudet ja
-lisenssit*.
+mukana. Paketti on iso — asennettuna noin 700 Mt. Ks. [*Riippuvuudet ja
+lisenssit*](#riippuvuudet-ja-lisenssit).
 
 Ensimmäisellä käynnistyksellä ohjelma ilmoittaa, ettei tapahtumavientiä vielä
 ole: lataa vienti Nordnetista (tapahtumien vienti CSV-muodossa) ja tuo se
 painikkeesta **Tuo vienti**. Kaikki oma data — viennit, asetukset, tunnuskartta, omat
 kirjaukset ja kurssivälimuisti — tallentuu kansioon `data/`, joka on jätetty
-versionhallinnan ulkopuolelle (ks. *Oma data ja yksityisyys*).
+versionhallinnan ulkopuolelle (ks. [*Oma data ja yksityisyys*](#oma-data-ja-yksityisyys)).
 
 ### Kokeilu esimerkkisalkulla
 
@@ -121,7 +121,7 @@ joskus sotkeutuvat, poista kansio ja luo se uudelleen.
 | `Esc` osinkosivulla | palaa päänäkymään |
 
 Testit ajetaan `python -m pytest` (vaatii `pip install -r
-requirements-dev.txt`) — ks. *Testit* alempana.
+requirements-dev.txt`) — ks. [*Testit*](#testit) alempana.
 
 ## Uuden tapahtumaviennin tuonti
 
@@ -153,7 +153,7 @@ jätettyä tiedostoa ei huomioida. Tiedoston voi myös kopioida kansioon itse
 ilman painiketta.
 
 Jos vienti tuo mukanaan yhtiön tai rahaston, jota ohjelma ei tunne, sille
-**etsitään hintalähde automaattisesti** (ks. *Tunnuskartta*). Ohjelma kertoo
+**etsitään hintalähde automaattisesti** (ks. [*Tunnuskartta*](#tunnuskartta)). Ohjelma kertoo
 viestillä, jos tunnus löytyi. Jos ei löytynyt, **napsauta riviä
 omistustaulukossa hiiren oikealla** ja valitse *Vaihda hintalähde* (tai
 kaksoisnapsauta riviä ja paina omistusnäkymän *Vaihda hintalähde…*), ja anna
@@ -193,9 +193,9 @@ Uudelle yhtiölle voi antaa lomakkeessa Yahoo-tunnuksen (esim. `SAMPO.HE`),
 jolloin kurssihistoria haetaan automaattisesti seuraavalla latauksella. Ilman
 tunnusta arvo pysyy viimeisimmässä omassa kauppahinnassa (rivi merkitään `≈`).
 
-**Kryptot omina kirjauksina.** Muualla kuin Nordnetissa ostetut kryptot
+<a id="kryptot-omina-kirjauksina"></a>**Kryptot omina kirjauksina.** Muualla kuin Nordnetissa ostetut kryptot
 lisätään ostoina ja myynteinä tällä lomakkeella, ja Yahoo-tunnukseksi
-annetaan esim. `BTC-EUR` tai `ETH-EUR` (ks. *Kryptovaluutat*). Kryptopörssin
+annetaan esim. `BTC-EUR` tai `ETH-EUR` (ks. [*Kryptovaluutat*](#kryptovaluutat)). Kryptopörssin
 tapahtumaviennin voi lukea tekoälyavustajalla ja antaa sen lisätä kaupat
 omiksi kirjauksiksi (`data/journal.json`). Tarkista lopputulos: kappaleet,
 hinnat ja kulut euroina sekä päivät. Jos ostoihin käytetty raha ei tullut
@@ -226,7 +226,7 @@ tulevat Nordnetin tiedostosta.
 Tuottokorttien luvut ovat samat kuin Tuottojaksot-taulukon vastaavilla
 riveillä (*1 pv*, *1 kk*, *Vuoden alusta*, *1 vuosi*, *Alusta*) — testit
 varmistavat tämän. ▾-painikkeesta valitaan kortille enintään kolme
-vertailuindeksiä (ks. *Vertailuindeksit*). YTD-jakso vaihtuu itsestään
+vertailuindeksiä (ks. [*Vertailuindeksit*](#vertailuindeksit)). YTD-jakso vaihtuu itsestään
 vuodenvaihteessa.
 
 **Rahastot päivän muutoksessa.** Rahaston päivän arvo julkaistaan vasta
@@ -266,8 +266,8 @@ selittämättä.
 
 **Miksi ero voi olla suuri.** Luotolla vivutetussa salkussa salkku % ja opo %
 voivat erota paljon. Ero syntyy vivusta (vipu = markkina-arvo / oma pääoma),
-ei pienen pääoman päivistä — ne on rajattu ketjun ulkopuolelle (ks. *Oman
-pääoman tuotto*). Esimerkiksi kaksinkertaisella vivulla arvopapereiden −13 %
+ei pienen pääoman päivistä — ne on rajattu ketjun ulkopuolelle (ks. [*Oman
+pääoman tuotto*](#oman-pääoman-tuotto)). Esimerkiksi kaksinkertaisella vivulla arvopapereiden −13 %
 vuosi on omalle pääomalle noin −25 %, ja se vaatii +33 % pelkästään
 palautuakseen. Lisäksi luoton korot pienentävät vain opo %:ia.
 
@@ -459,7 +459,7 @@ kirjaa varauksen saamiseksi — niin oma pääoma ei notkahda niinä päivinä.
 (esim. `<YHTIÖ> MERKINTÄSITOUMUS LISTA YA`). Ne on suodatettu pois
 positioista.
 
-**Arvopaperin vaihto.** Kun arvopaperi muuttuu toiseksi (esim. omana
+<a id="arvopaperin-vaihto"></a>**Arvopaperin vaihto.** Kun arvopaperi muuttuu toiseksi (esim. omana
 ISIN-koodinaan kirjattujen bonusosakkeiden yhdistely pääsarjaan), viennissä
 on pari
 `VAIHTO AP-OTTO` + `VAIHTO AP-JÄTTÖ` samalla päivällä ja tapahtumatekstillä.
@@ -506,7 +506,7 @@ oma pääoma (YTD:n lähtökohta) lisäosakkeiden arvon verran Nordnetin sillois
 lukua suurempi.
 Verotuksellinen hankintapäivä (ansaitsevien osakkeiden päivä) säilyy erässä.
 
-**Tunnistamattomat vientirivit.** Rivit, joita ohjelma ei osaa käsitellä
+<a id="tunnistamattomat-vientirivit"></a>**Tunnistamattomat vientirivit.** Rivit, joita ohjelma ei osaa käsitellä
 oikein, näkyvät Tiedot-välilehden alussa kohdassa *Tunnistamattomat
 vientirivit*, ja välilehdessä on silloin varoituskuvake. Tällaisia ovat
 tuntematon tapahtumatyyppi (vaikuttaa vain kassaan), Nordnetin mitätöimä
@@ -583,12 +583,12 @@ arvio, ei kirjanpitoa.
 
 **Omana ISIN-koodinaan kirjatut bonusosakkeet** voi näyttää osinkosivulla
 yhtenä rivinä saman yhtiön tavallisten osakkeiden kanssa (kenttä
-`dividends_with`, ks. *Tunnuskartta*): taloudellisesti kyse on samasta
+`dividends_with`, ks. [*Tunnuskartta*](#tunnuskartta)): taloudellisesti kyse on samasta
 yhtiöstä. Pääsarjaan yhdistelyn jälkeen ne ovat muutenkin
-tavallisia osakkeita (ks. *Arvopaperin vaihto*).
+tavallisia osakkeita (ks. [*Arvopaperin vaihto*](#arvopaperin-vaihto)).
 
 Toteutunut osinkohistoria tulee samasta kurssihausta kuin päätöskurssitkin.
-Eteenpäin katsova ennuste vaatii oman kevyen hakunsa — ks. *Kurssien haku*.
+Eteenpäin katsova ennuste vaatii oman kevyen hakunsa — ks. [*Kurssien haku*](#kurssien-haku).
 
 ## Vertailuindeksit
 
@@ -703,7 +703,7 @@ päivän kurssi, sen tunnuksen päätöskursseja ei haeta uudelleen. Käynnistys
 hakee silti aina samat asiat kuin `F5`: puuttuvat päätöskurssit,
 päivänsisäiset kurssit ja rahastojen arvot (`--offline` ohittaa haun).
 
-**Kryptovaluutat** (Yahoon `XXX-EUR`-tyyppiset tunnukset) noteerataan
+<a id="kryptovaluutat"></a>**Kryptovaluutat** (Yahoon `XXX-EUR`-tyyppiset tunnukset) noteerataan
 ympäri vuorokauden myös viikonloppuisin. Niiden päivärivi kattaa
 UTC-vuorokauden, joten odotettu päätöskurssipäivä on viimeisin *päättynyt*
 UTC-päivä, viikonloput mukaan lukien, eikä klo 19 -rajaa käytetä. Yahoon
@@ -1031,7 +1031,7 @@ varoittaa ja käyttää välimuistia tai omia kauppahintoja.
 | [yfinance](https://github.com/ranaroussi/yfinance) | kurssihaku | Apache 2.0 |
 | [requests](https://requests.readthedocs.io/) | Nordnetin ja Nasdaqin haut | Apache 2.0 |
 
-Salkun oma koodi on MIT-lisensoitu (ks. *Lisenssi*). Repo ei jaa Qt:ta
+Salkun oma koodi on MIT-lisensoitu (ks. [*Lisenssi*](#lisenssi)). Repo ei jaa Qt:ta
 itseään, vaan jokainen asentaa sen `pip`illä, joten ohjelman käyttö ja
 lähdekoodin jakaminen eivät tuo Qt:n osalta lisävelvoitteita.
 

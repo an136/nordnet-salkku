@@ -291,9 +291,11 @@ def main(argv: list[str]) -> int:
         return 1
     write(target)
     print(f"Esimerkkisalkku luotu: {target}\n\n"
-          f"Käynnistä se näin (Windows):\n"
-          f"  set SALKKU_DATA_DIR={target}\n"
-          f"  python main.py --offline\n")
+          f"Käynnistä se näin.\n\n"
+          f"Windowsissa (PowerShell):\n"
+          f'  $env:SALKKU_DATA_DIR = "{target}"; python main.py --offline\n\n'
+          f"macOS/Linux:\n"
+          f'  SALKKU_DATA_DIR="{target}" python main.py --offline\n')
     return 0
 
 

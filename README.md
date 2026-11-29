@@ -1,4 +1,4 @@
-# Salkku
+# Nordnet-salkku
 
 Sijoitussalkun seurantaohjelma. Lukee Nordnetin tapahtumaviennin, rakentaa
 siitä salkun tilanteen ja historian, hakee päätöskurssit ja päivänsisäiset
@@ -8,7 +8,7 @@ suoraan Nordnetista) ja
 näyttää kaiken yhdessä näkymässä. Avoinna oleva ikkuna päivittää kurssit
 itse 15 minuutin välein (ks. *Kurssien haku*).
 
-> **In English:** Salkku is a desktop portfolio tracker (Python, PySide6) for
+> **In English:** Nordnet-salkku is a desktop portfolio tracker (Python, PySide6) for
 > the Finnish Nordnet transaction export. It rebuilds positions, FIFO cost
 > basis, cash and credit from the raw export, fetches closing prices from
 > Yahoo Finance and shows time-weighted returns (with and without leverage),
@@ -40,7 +40,7 @@ vientirivit*), ja niiden pohjalta tunnistuksen voi lisätä.
 > (see *Tunnistamattomat vientirivit*), and support for them can be added
 > from there.
 
-![Salkku-ohjelman päänäkymä: tunnusluvut, omistukset, jakauma ja tuottokehitys vertailuindeksiin](docs/kuvakaappaus.png)
+![Nordnet-salkku-ohjelman päänäkymä: tunnusluvut, omistukset, jakauma ja tuottokehitys vertailuindeksiin](docs/kuvakaappaus.png)
 
 *Kuvassa on ohjelman mukana tuleva keksitty esimerkkisalkku (ks. Kokeilu esimerkkisalkulla).*
 
